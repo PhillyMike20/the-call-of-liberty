@@ -8,6 +8,7 @@ import {
   BOOK_PAGE_COUNT,
   KINDLE_ISBN,
   KINDLE_OFFER_NOTE,
+  PAGE_PATHS,
   SAMPLE_PDF_URL,
 } from "@/lib/site";
 import { ResponsiveImage } from "@/components/landing/ResponsiveImage";
@@ -20,7 +21,7 @@ const Book = () => {
     title: "About the Book | The Call of Liberty",
     description:
       "Preview The Call of Liberty: George Washington's Epic Journey, an illustrated epic poem for ages 7–12 with sample pages, illustrations, trailer, and book details.",
-    path: "/book",
+    path: PAGE_PATHS.book,
   });
 
   return (

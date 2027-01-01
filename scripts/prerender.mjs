@@ -12,38 +12,39 @@ const routes = [
   {
     url: "/",
     outfile: "index.html",
+    canonical: `${SITE_URL}/`,
   },
   {
-    url: "/book",
+    url: "/book/",
     outfile: "book/index.html",
     title: "About the Book | The Call of Liberty",
     description:
       "Preview The Call of Liberty: George Washington's Epic Journey, an illustrated epic poem for ages 7–12 with sample pages, illustrations, trailer, and book details.",
-    canonical: `${SITE_URL}/book`,
+    canonical: `${SITE_URL}/book/`,
   },
   {
-    url: "/educators",
+    url: "/educators/",
     outfile: "educators/index.html",
     title: "For Educators & Homeschoolers | The Call of Liberty",
     description:
       "Resources for families, librarians, teachers, and homeschoolers reading The Call of Liberty with children ages 7–12.",
-    canonical: `${SITE_URL}/educators`,
+    canonical: `${SITE_URL}/educators/`,
   },
   {
-    url: "/author",
+    url: "/author/",
     outfile: "author/index.html",
     title: "About the Author | The Call of Liberty",
     description:
       "Meet Michael Stirm II, author of The Call of Liberty. He holds an MA in English and a Master of Information from Rutgers University and a BA in English from Saint Joseph's University.",
-    canonical: `${SITE_URL}/author`,
+    canonical: `${SITE_URL}/author/`,
   },
   {
-    url: "/buy",
+    url: "/buy/",
     outfile: "buy/index.html",
     title: "Buy The Call of Liberty | Paperback and Kindle",
     description:
       "Buy The Call of Liberty: George Washington's Epic Journey as a paperback or Kindle edition on Amazon.",
-    canonical: `${SITE_URL}/buy`,
+    canonical: `${SITE_URL}/buy/`,
   },
   {
     url: "/404",
@@ -60,6 +61,36 @@ function replaceTag(html, pattern, replacement) {
     throw new Error(`Expected to find ${pattern} in prerender template`);
   }
   return html.replace(pattern, replacement);
+}
+
+function applyJsonLdUrl(html, route) {
+  const pattern = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/;
+  const match = html.match(pattern);
+  if (!match) {
+    throw new Error("Expected JSON-LD script in prerender template");
+  }
+
+  const data = JSON.parse(match[1]);
+  const graph = data["@graph"];
+  if (!Array.isArray(graph)) {
+    throw new Error("Expected JSON-LD @graph in prerender template");
+  }
+
+  const webPage = graph.find((node) => node["@type"] === "WebPage");
+  if (!webPage) {
+    throw new Error("Expected JSON-LD WebPage node in prerender template");
+  }
+
+  webPage.url = route.canonical;
+  webPage["@id"] = `${route.canonical}#webpage`;
+  if (route.title) {
+    webPage.name = route.title;
+  }
+
+  return html.replace(
+    pattern,
+    `<script type="application/ld+json">\n      ${JSON.stringify(data, null, 2).replace(/\n/g, "\n      ")}\n    </script>`,
+  );
 }
 
 function applyPageMeta(html, route) {
@@ -108,6 +139,7 @@ function applyPageMeta(html, route) {
       /<meta property="og:url" content="[^"]*" \/>/,
       `<meta property="og:url" content="${route.canonical}" />`,
     );
+    next = applyJsonLdUrl(next, route);
   }
 
   if (route.robots) {
