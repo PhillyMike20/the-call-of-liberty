@@ -5,6 +5,7 @@ import LookInsideSection from "@/components/landing/LookInsideSection";
 import TestimonialsSection from "@/components/landing/TestimonialsSection";
 import AuthorTeaserSection from "@/components/landing/AuthorTeaserSection";
 import EducatorsSection from "@/components/landing/EducatorsSection";
+import EducatorGuideSection from "@/components/landing/EducatorGuideSection";
 import NewsletterSection from "@/components/landing/NewsletterSection";
 import FooterSection from "@/components/landing/FooterSection";
 
@@ -18,6 +19,7 @@ const Index = () => {
         <LookInsideSection />
         <TestimonialsSection />
         <EducatorsSection />
+        <EducatorGuideSection />
         <AuthorTeaserSection />
         <NewsletterSection />
         <FooterSection />
