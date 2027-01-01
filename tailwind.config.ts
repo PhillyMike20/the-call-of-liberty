@@ -55,6 +55,7 @@ export default {
         "gold-light": "hsl(var(--gold-light))",
         navy: "hsl(var(--navy))",
         "navy-dark": "hsl(var(--navy-dark))",
+        night: "hsl(var(--night))",
         cream: "hsl(var(--cream))",
         sunset: "hsl(var(--sunset))",
         "warm-brown": "hsl(var(--warm-brown))",

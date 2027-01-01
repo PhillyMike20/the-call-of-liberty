@@ -19,11 +19,11 @@ const HeroSection = () => {
       <div className="container relative z-10 flex flex-col lg:flex-row items-center justify-center gap-12 px-4 pb-20 pt-28 min-h-screen">
         <div className="animate-float">
           <div className="relative">
-            <div className="absolute -inset-4 bg-gradient-to-r from-gold to-sunset opacity-30 blur-2xl rounded-lg" />
+            <div className="absolute -inset-4 bg-gold/20 blur-2xl rounded-lg" />
             <img
               src={bookCover}
               alt="The Call of Liberty: George Washington's Epic Journey - Book Cover"
-              className="relative w-72 md:w-80 lg:w-96 rounded-lg shadow-2xl"
+              className="relative w-72 rounded-md border-[3px] border-gold shadow-2xl md:w-80 lg:w-96"
             />
           </div>
         </div>

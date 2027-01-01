@@ -8,26 +8,26 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 45 40% 97%;
+    --background: 50 37% 97%;
     --foreground: 210 35% 20%;
 
-    --card: 45 35% 98%;
+    --card: 50 40% 99%;
     --card-foreground: 210 35% 20%;
 
-    --popover: 45 35% 98%;
+    --popover: 50 40% 99%;
     --popover-foreground: 210 35% 20%;
 
     --primary: 210 55% 35%;
-    --primary-foreground: 45 40% 97%;
+    --primary-foreground: 50 37% 97%;
 
     --secondary: 42 85% 58%;
     --secondary-foreground: 210 35% 20%;
 
-    --muted: 45 25% 92%;
+    --muted: 42 25% 92%;
     --muted-foreground: 210 20% 45%;
 
     --accent: 18 90% 58%;
-    --accent-foreground: 45 40% 97%;
+    --accent-foreground: 50 37% 97%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
@@ -38,12 +38,13 @@ All colors MUST be HSL.
 
     --radius: 0.5rem;
 
-    /* Custom colors for the book theme - brighter palette */
+    /* Proposal palette drawn from the book art */
     --gold: 42 85% 58%;
     --gold-light: 48 75% 72%;
     --navy: 210 55% 35%;
-    --navy-dark: 210 60% 22%;
-    --cream: 45 40% 97%;
+    --navy-dark: 210 61% 22%;
+    --night: 216 62% 15%;
+    --cream: 50 37% 97%;
     --sunset: 18 90% 58%;
     --warm-brown: 25 50% 40%;
 
@@ -89,8 +90,9 @@ All colors MUST be HSL.
     --gold: 42 85% 58%;
     --gold-light: 48 75% 72%;
     --navy: 210 55% 35%;
-    --navy-dark: 210 60% 22%;
-    --cream: 45 40% 97%;
+    --navy-dark: 210 61% 22%;
+    --night: 216 62% 15%;
+    --cream: 50 37% 97%;
     --sunset: 18 90% 58%;
     --warm-brown: 25 50% 40%;
 
@@ -126,10 +128,14 @@ All colors MUST be HSL.
   }
   
   .bg-gradient-hero {
-    background: linear-gradient(135deg, hsl(var(--navy-dark)) 0%, hsl(var(--navy)) 50%, hsl(var(--gold) / 0.3) 100%);
+    background: linear-gradient(135deg, hsl(var(--night)) 0%, hsl(var(--navy-dark)) 60%, hsl(var(--navy)) 100%);
   }
   
   .bg-gradient-warm {
-    background: linear-gradient(180deg, hsl(var(--cream)) 0%, hsl(var(--gold-light) / 0.3) 100%);
+    background: linear-gradient(180deg, hsl(var(--cream)) 0%, hsl(var(--muted)) 100%);
+  }
+
+  .gold-rule {
+    border-top: 1px solid hsl(var(--gold) / 0.55);
   }
 }
