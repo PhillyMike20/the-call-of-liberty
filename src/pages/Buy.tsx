@@ -10,7 +10,10 @@ import {
   KINDLE_OFFER_NOTE,
   SAMPLE_PDF_URL,
 } from "@/lib/site";
+import { ResponsiveImage } from "@/components/landing/ResponsiveImage";
 import bookCover from "@/assets/book-cover-new.jpeg";
+import cover480 from "@/assets/optimized/cover-480.webp";
+import cover800 from "@/assets/optimized/cover-800.webp";
 
 const Buy = () => {
   usePageMeta({
@@ -24,9 +27,14 @@ const Buy = () => {
     <SiteLayout>
       <section className="bg-gradient-warm py-20">
         <div className="container grid items-center gap-12 px-4 lg:grid-cols-2">
-          <img
+          <ResponsiveImage
             src={bookCover}
+            webpSrcSet={`${cover480} 480w, ${cover800} 800w`}
+            sizes="(max-width: 768px) 16rem, 20rem"
             alt="The Call of Liberty: George Washington's Epic Journey - Book Cover"
+            width={1199}
+            height={1920}
+            loading="eager"
             className="mx-auto w-64 rounded-lg shadow-2xl md:w-80"
           />
           <div>

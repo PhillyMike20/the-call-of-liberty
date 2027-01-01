@@ -8,6 +8,7 @@ import EducatorsSection from "@/components/landing/EducatorsSection";
 import EducatorGuideSection from "@/components/landing/EducatorGuideSection";
 import NewsletterSection from "@/components/landing/NewsletterSection";
 import FooterSection from "@/components/landing/FooterSection";
+import { StickyBuyBar } from "@/components/landing/StickyBuyBar";
 
 const Index = () => {
   return (
@@ -24,6 +25,7 @@ const Index = () => {
         <NewsletterSection />
         <FooterSection />
       </main>
+      <StickyBuyBar />
     </>
   );
 };
