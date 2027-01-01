@@ -88,7 +88,7 @@ const HeroSection = () => {
               rel="noopener noreferrer"
               className="text-sm text-gold-light underline-offset-4 hover:underline"
             >
-              Read reviews on Amazon ({AMAZON_RATING_LABEL})
+              {AMAZON_RATING_LABEL}
             </a>
           </div>
         </div>

@@ -24,7 +24,9 @@ export const KINDLE_PRICE_USD = "4.99";
 
 export const AMAZON_KINDLE_URL = "https://www.amazon.com/dp/B0GC9ZCS9W";
 
-export const AMAZON_RATING_LABEL = "4.0 out of 5 on Amazon";
+export const AMAZON_RATING_LABEL = "4.0 out of 5 stars on Amazon";
+
+export const KINDLE_OFFER_NOTE = "Free with Kindle Unlimited, or $4.99";
 
 export const SAMPLE_PDF_URL =
   "https://drive.google.com/file/d/1VjA1eDE4jJfgtxUQ0oKBF5Y-axCF82Q1/view?usp=drive_link";

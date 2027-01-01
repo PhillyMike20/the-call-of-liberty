@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { AmazonBuyLink } from "@/components/landing/AmazonBuyLink";
-import { BOOK_ISBN, SAMPLE_PDF_URL } from "@/lib/site";
+import { BOOK_ISBN, KINDLE_OFFER_NOTE, SAMPLE_PDF_URL } from "@/lib/site";
 import { ExternalLink } from "lucide-react";
 
 const FooterSection = () => {
@@ -25,7 +25,7 @@ const FooterSection = () => {
               className="bg-secondary hover:bg-primary-foreground hover:text-primary text-secondary-foreground font-semibold text-lg px-8 py-6 transition-all duration-300 hover:scale-105 hover:shadow-lg"
             >
               <AmazonBuyLink trackingId="buy-amazon-footer" location="footer">
-                Buy on Amazon
+                Buy paperback on Amazon
                 <ExternalLink className="w-4 h-4 ml-2" />
               </AmazonBuyLink>
             </Button>
@@ -35,10 +35,21 @@ const FooterSection = () => {
               variant="outline"
               className="border-cream/50 bg-transparent text-cream hover:bg-cream/20 hover:border-cream font-semibold text-lg px-8 py-6"
             >
-              <a href={SAMPLE_PDF_URL} target="_blank" rel="noopener noreferrer">
-                Read a Sample
-              </a>
+              <AmazonBuyLink trackingId="buy-kindle-footer" location="footer" format="kindle">
+                Get the Kindle edition
+              </AmazonBuyLink>
             </Button>
+          </div>
+          <p className="mt-3 text-sm text-cream/70">{KINDLE_OFFER_NOTE}</p>
+          <div className="mt-4">
+            <a
+              href={SAMPLE_PDF_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-gold-light underline-offset-4 hover:underline"
+            >
+              Read a Sample
+            </a>
           </div>
         </div>
         
