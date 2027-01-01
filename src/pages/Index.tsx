@@ -1,3 +1,4 @@
+import SiteHeader from "@/components/landing/SiteHeader";
 import HeroSection from "@/components/landing/HeroSection";
 import AboutSection from "@/components/landing/AboutSection";
 import TrailerSection from "@/components/landing/TrailerSection";
@@ -10,17 +11,20 @@ import FooterSection from "@/components/landing/FooterSection";
 
 const Index = () => {
   return (
-    <main className="overflow-hidden">
-      <HeroSection />
-      <AboutSection />
-      <TrailerSection />
-      <GallerySection />
-      <TestimonialsSection />
-      <AuthorSection />
-      <EducatorsSection />
-      <NewsletterSection />
-      <FooterSection />
-    </main>
+    <>
+      <SiteHeader />
+      <main className="overflow-hidden">
+        <HeroSection />
+        <AboutSection />
+        <TrailerSection />
+        <GallerySection />
+        <TestimonialsSection />
+        <AuthorSection />
+        <EducatorsSection />
+        <NewsletterSection />
+        <FooterSection />
+      </main>
+    </>
   );
 };
 

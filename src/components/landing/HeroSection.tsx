@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { AmazonBuyLink } from "@/components/landing/AmazonBuyLink";
 import bookCover from "@/assets/book-cover-new.jpeg";
 
 const HeroSection = () => {
@@ -10,7 +11,7 @@ const HeroSection = () => {
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-sunset rounded-full blur-3xl" />
       </div>
       
-      <div className="container relative z-10 flex flex-col lg:flex-row items-center justify-center gap-12 py-20 px-4 min-h-screen">
+      <div className="container relative z-10 flex flex-col lg:flex-row items-center justify-center gap-12 px-4 pb-20 pt-28 min-h-screen">
         {/* Book Cover */}
         <div className="animate-float">
           <div className="relative">
@@ -49,13 +50,9 @@ const HeroSection = () => {
               size="lg"
               className="bg-gold text-navy hover:bg-cream hover:text-navy font-semibold text-lg px-8 py-6 transition-colors"
             >
-              <a
-                href="https://www.amazon.com/Call-Liberty-George-Washingtons-Journey/dp/B0GBRFMQX7"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <AmazonBuyLink trackingId="buy-amazon-hero" location="hero">
                 Buy the Book
-              </a>
+              </AmazonBuyLink>
             </Button>
             
             <Button
