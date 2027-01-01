@@ -9,7 +9,7 @@ const navLinks = [
 
 const SiteHeader = () => {
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-cream/10 bg-navy-dark/90 backdrop-blur-md">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-gold/30 bg-night/95 backdrop-blur-md">
       <nav
         aria-label="Primary"
         className="container flex items-center justify-between gap-3 px-4 py-3"

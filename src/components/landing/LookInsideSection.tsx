@@ -46,7 +46,7 @@ const LookInsideSection = () => {
           <p className="mb-3 font-body text-xs uppercase tracking-widest text-warm-brown">
             From the opening
           </p>
-          <blockquote className="font-body text-xl italic leading-relaxed text-foreground">
+          <blockquote className="gold-rule pt-4 font-body text-xl italic leading-relaxed text-foreground">
             Oh Muse, I beseech your helping hand,
             <br />
             As I weave this story, bold and grand.

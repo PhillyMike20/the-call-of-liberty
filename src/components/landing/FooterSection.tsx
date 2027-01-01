@@ -5,7 +5,7 @@ import { ExternalLink } from "lucide-react";
 
 const FooterSection = () => {
   return (
-    <footer className="py-16 bg-navy-dark">
+    <footer className="bg-night py-16">
       <div className="container px-4">
         {/* Final CTA */}
         <div className="text-center mb-12">
