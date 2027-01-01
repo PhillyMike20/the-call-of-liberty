@@ -14,6 +14,38 @@ const routes = [
     outfile: "index.html",
   },
   {
+    url: "/book",
+    outfile: "book/index.html",
+    title: "About the Book | The Call of Liberty",
+    description:
+      "Preview The Call of Liberty: George Washington's Epic Journey, an illustrated epic poem for ages 7–12 with sample pages, illustrations, trailer, and book details.",
+    canonical: `${SITE_URL}/book`,
+  },
+  {
+    url: "/educators",
+    outfile: "educators/index.html",
+    title: "For Educators & Homeschoolers | The Call of Liberty",
+    description:
+      "Resources for families, librarians, teachers, and homeschoolers reading The Call of Liberty with children ages 7–12.",
+    canonical: `${SITE_URL}/educators`,
+  },
+  {
+    url: "/author",
+    outfile: "author/index.html",
+    title: "About the Author | The Call of Liberty",
+    description:
+      "Meet Michael Stirm II, author of The Call of Liberty: George Washington's Epic Journey.",
+    canonical: `${SITE_URL}/author`,
+  },
+  {
+    url: "/buy",
+    outfile: "buy/index.html",
+    title: "Buy The Call of Liberty | Paperback and Kindle",
+    description:
+      "Buy The Call of Liberty: George Washington's Epic Journey as a paperback or Kindle edition on Amazon.",
+    canonical: `${SITE_URL}/buy`,
+  },
+  {
     url: "/404",
     outfile: "404.html",
     title: "Page not found | The Call of Liberty",
@@ -116,7 +148,9 @@ async function prerender() {
     }
 
     html = applyPageMeta(html, route);
-    fs.writeFileSync(path.join(distDir, route.outfile), html);
+    const outfile = path.join(distDir, route.outfile);
+    fs.mkdirSync(path.dirname(outfile), { recursive: true });
+    fs.writeFileSync(outfile, html);
     console.log(`Prerendered ${route.url} -> dist/${route.outfile}`);
   }
 }

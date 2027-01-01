@@ -10,10 +10,20 @@ const app = (
   </BrowserRouter>
 );
 
-const isHomePath =
-  window.location.pathname === "/" || window.location.pathname === "/index.html";
+const prerenderedPaths = new Set([
+  "/",
+  "/index.html",
+  "/book",
+  "/book/",
+  "/educators",
+  "/educators/",
+  "/author",
+  "/author/",
+  "/buy",
+  "/buy/",
+]);
 
-if (root.hasChildNodes() && isHomePath) {
+if (root.hasChildNodes() && prerenderedPaths.has(window.location.pathname)) {
   hydrateRoot(root, app);
 } else {
   root.replaceChildren();
