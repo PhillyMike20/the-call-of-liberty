@@ -11,16 +11,16 @@ const NewsletterSection = () => {
           </div>
 
           <h2 className="mb-4 font-serif text-3xl font-bold text-primary-foreground md:text-4xl">
-            For Parents and Educators
+            Get updates and new resources
           </h2>
           <p className="mb-8 font-body text-lg leading-relaxed text-primary-foreground/80">
-            Join the adult list for news about The Call of Liberty and the free Family
-            & Educator Discussion Guide for families, homeschoolers, librarians, and teachers.
+            Optional signup for adults 18+ who want news about The Call of Liberty
+            and future resources for families, homeschoolers, librarians, and teachers.
           </p>
 
           <MailchimpSignupForm
-            submitLabel="Send me the guide"
-            successMessage="Thank you. You are on the adult list for educator updates."
+            submitLabel="Get updates"
+            successMessage="Thank you. You are on the adult list for updates and new resources."
           />
 
           <p className="mt-4 text-sm text-primary-foreground/60">

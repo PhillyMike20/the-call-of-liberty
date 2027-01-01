@@ -34,7 +34,7 @@ const routes = [
     outfile: "author/index.html",
     title: "About the Author | The Call of Liberty",
     description:
-      "Meet Michael Stirm II, author of The Call of Liberty: George Washington's Epic Journey.",
+      "Meet Michael Stirm II, author of The Call of Liberty. He holds an MA in English and a Master of Information from Rutgers University and a BA in English from Saint Joseph's University.",
     canonical: `${SITE_URL}/author`,
   },
   {

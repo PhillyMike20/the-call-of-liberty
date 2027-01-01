@@ -31,6 +31,8 @@ export const KINDLE_OFFER_NOTE = "Free with Kindle Unlimited, or $4.99";
 export const SAMPLE_PDF_URL =
   "https://drive.google.com/file/d/1VjA1eDE4jJfgtxUQ0oKBF5Y-axCF82Q1/view?usp=drive_link";
 
+export const EDUCATOR_GUIDE_PATH = "/the-call-of-liberty-educator-guide.pdf";
+
 export const TRAILER_YOUTUBE_ID = "RNUJRn6WOf8";
 
 export const HOME_TITLE = `${BOOK_TITLE} | Children's Book`;

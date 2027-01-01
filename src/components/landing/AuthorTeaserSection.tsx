@@ -26,9 +26,10 @@ const AuthorTeaserSection = () => {
               Michael Stirm II
             </h2>
             <p className="mb-6 font-body leading-relaxed text-muted-foreground">
-              Michael studied English, spent a formative semester in Rome, and fell in love
-              with epic poems like The Odyssey, The Iliad, and The Aeneid. He wrote The Call
-              of Liberty so young readers could meet an American epic of their own.
+              Michael holds an MA in English and a Master of Information from Rutgers University
+              and a BA in English from Saint Joseph&apos;s University. He has taught college-level
+              courses and wrote The Call of Liberty so young readers could meet an American epic
+              of their own.
             </p>
             <a
               href="/author"

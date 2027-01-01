@@ -20,7 +20,7 @@ const Index = () => {
         <LookInsideSection />
         <TestimonialsSection />
         <EducatorsSection />
-        <EducatorGuideSection />
+        <EducatorGuideSection downloadLocation="homepage" />
         <AuthorTeaserSection />
         <NewsletterSection />
         <FooterSection />

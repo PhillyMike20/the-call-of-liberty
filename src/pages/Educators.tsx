@@ -31,7 +31,7 @@ const Educators = () => {
           </p>
         </div>
       </section>
-      <EducatorGuideSection />
+      <EducatorGuideSection downloadLocation="educators-page" />
       <EducatorsSection />
       <section className="bg-primary py-16">
         <div className="container px-4 text-center">
