@@ -1,0 +1,83 @@
+import { GraduationCap, Home, BookOpen, Heart } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+const benefits = [
+  {
+    icon: GraduationCap,
+    title: "Classroom Ready",
+    description: "Perfect for literature and history units. The poetic format engages students and sparks discussion.",
+  },
+  {
+    icon: Home,
+    title: "Homeschool Favorite",
+    description: "An ideal read-aloud that combines English and American History in one beautiful package.",
+  },
+  {
+    icon: BookOpen,
+    title: "Read-Aloud Magic",
+    description: "The lyrical verse is designed to be read aloud, creating memorable family moments.",
+  },
+  {
+    icon: Heart,
+    title: "Gift-Worthy",
+    description: "A meaningful gift that inspires young readers with timeless values and beautiful art.",
+  },
+];
+
+const EducatorsSection = () => {
+  return (
+    <section className="py-24 bg-gradient-warm">
+      <div className="container px-4">
+        {/* Section Header */}
+        <div className="text-center max-w-3xl mx-auto mb-16">
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-6">
+            For Educators & Homeschool Families
+          </h2>
+          <p className="text-lg text-muted-foreground font-body leading-relaxed">
+            Transform how children experience American history. The Call of Liberty makes 
+            learning engaging, imaginative, and unforgettable.
+          </p>
+        </div>
+        
+        {/* Benefits Grid */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+          {benefits.map((benefit) => (
+            <div
+              key={benefit.title}
+              className="bg-card rounded-xl p-6 text-center hover:shadow-lg transition-shadow duration-300"
+            >
+              <div className="w-12 h-12 bg-secondary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                <benefit.icon className="w-6 h-6 text-secondary" />
+              </div>
+              <h3 className="text-lg font-serif font-semibold text-foreground mb-2">
+                {benefit.title}
+              </h3>
+              <p className="text-sm text-muted-foreground font-body">
+                {benefit.description}
+              </p>
+            </div>
+          ))}
+        </div>
+        
+        {/* CTA */}
+        <div className="text-center">
+          <Button
+            asChild
+            size="lg"
+            className="bg-primary hover:bg-secondary hover:text-secondary-foreground text-primary-foreground font-semibold text-lg px-8 py-6 transition-all duration-300 hover:scale-105 hover:shadow-lg"
+          >
+            <a
+              href="https://www.amazon.com/Call-Liberty-George-Washingtons-Journey/dp/B0GBRFMQX7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get Your Copy Today
+            </a>
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default EducatorsSection;
