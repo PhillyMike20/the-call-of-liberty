@@ -67,6 +67,15 @@ const HeroSection = () => {
                 Read a Sample
               </a>
             </Button>
+
+            <Button
+              asChild
+              variant="outline"
+              size="lg"
+              className="border-2 border-cream/50 bg-transparent text-cream hover:bg-cream/20 hover:border-cream font-semibold text-lg px-8 py-6 transition-colors"
+            >
+              <a href="#trailer">Watch the Trailer</a>
+            </Button>
           </div>
 
           <div className="mt-8 flex flex-col gap-2 text-cream/80 sm:flex-row sm:items-center sm:gap-6 justify-center lg:justify-start">
