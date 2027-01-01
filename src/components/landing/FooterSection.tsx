@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { AmazonBuyLink } from "@/components/landing/AmazonBuyLink";
 import { ExternalLink } from "lucide-react";
 
 const FooterSection = () => {
@@ -19,14 +20,10 @@ const FooterSection = () => {
             size="lg"
             className="bg-secondary hover:bg-primary-foreground hover:text-primary text-secondary-foreground font-semibold text-lg px-8 py-6 transition-all duration-300 hover:scale-105 hover:shadow-lg"
           >
-            <a
-              href="https://www.amazon.com/Call-Liberty-George-Washingtons-Journey/dp/B0GBRFMQX7"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <AmazonBuyLink trackingId="buy-amazon-footer" location="footer">
               Buy on Amazon
               <ExternalLink className="w-4 h-4 ml-2" />
-            </a>
+            </AmazonBuyLink>
           </Button>
         </div>
         
