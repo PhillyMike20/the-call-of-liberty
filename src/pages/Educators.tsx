@@ -1,5 +1,6 @@
 import { SiteLayout } from "@/components/landing/SiteLayout";
 import EducatorsSection from "@/components/landing/EducatorsSection";
+import EducatorGuideSection from "@/components/landing/EducatorGuideSection";
 import { AmazonBuyLink } from "@/components/landing/AmazonBuyLink";
 import { Button } from "@/components/ui/button";
 import { usePageMeta } from "@/hooks/use-page-meta";
@@ -30,6 +31,7 @@ const Educators = () => {
           </p>
         </div>
       </section>
+      <EducatorGuideSection />
       <EducatorsSection />
       <section className="bg-primary py-16">
         <div className="container px-4 text-center">
