@@ -1,5 +1,7 @@
 import { BookOpen, GraduationCap, MapPin } from "lucide-react";
+import { ResponsiveImage } from "@/components/landing/ResponsiveImage";
 import authorPhoto from "@/assets/author.jpg";
+import author256 from "@/assets/optimized/author-256.webp";
 
 const AuthorSection = () => {
   return (
@@ -18,10 +20,14 @@ const AuthorSection = () => {
               {/* Author Photo */}
               <div className="mx-auto md:mx-0">
                 <div className="w-32 h-32 rounded-full overflow-hidden shadow-lg ring-4 ring-secondary/30">
-                  <img 
-                    src={authorPhoto} 
-                    alt="Michael Stirm II" 
-                    className="w-full h-full object-cover"
+                  <ResponsiveImage
+                    src={authorPhoto}
+                    webpSrcSet={`${author256} 256w`}
+                    sizes="8rem"
+                    alt="Michael Stirm II"
+                    width={800}
+                    height={800}
+                    className="h-full w-full object-cover"
                   />
                 </div>
               </div>

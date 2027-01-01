@@ -5,23 +5,39 @@ import { Button } from "@/components/ui/button";
 import { AmazonBuyLink } from "@/components/landing/AmazonBuyLink";
 import TrailerSection from "@/components/landing/TrailerSection";
 import { SAMPLE_PDF_URL } from "@/lib/site";
+import { ResponsiveImage } from "@/components/landing/ResponsiveImage";
 import scene1 from "@/assets/scene1.png";
 import scene14 from "@/assets/scene14.png";
 import scene3 from "@/assets/scene3.png";
+import scene1_768 from "@/assets/optimized/scene1-768.webp";
+import scene1_1280 from "@/assets/optimized/scene1-1280.webp";
+import scene3_640 from "@/assets/optimized/scene3-640.webp";
+import scene3_1024 from "@/assets/optimized/scene3-1024.webp";
+import scene14_768 from "@/assets/optimized/scene14-768.webp";
+import scene14_1280 from "@/assets/optimized/scene14-1280.webp";
 
 const images = [
   {
     src: scene1,
+    webpSrcSet: `${scene1_768} 768w, ${scene1_1280} 1280w`,
+    width: 1536,
+    height: 1024,
     alt: "Young George Washington's adventure begins",
     caption: "Oh Muse",
   },
   {
     src: scene3,
+    webpSrcSet: `${scene3_640} 640w, ${scene3_1024} 1024w`,
+    width: 1024,
+    height: 1536,
     alt: "Washington meets Libertas in a mystical garden",
     caption: "The Call",
   },
   {
     src: scene14,
+    webpSrcSet: `${scene14_768} 768w, ${scene14_1280} 1280w`,
+    width: 1536,
+    height: 1024,
     alt: "Washington gazing at Libertas at sunset",
     caption: "Liberty Honored",
   },
@@ -72,9 +88,13 @@ const LookInsideSection = () => {
               onClick={() => setSelectedImage(image)}
             >
               <div className="relative overflow-hidden rounded-xl shadow-xl">
-                <img
+                <ResponsiveImage
                   src={image.src}
+                  webpSrcSet={image.webpSrcSet}
+                  sizes="(max-width: 768px) 100vw, 33vw"
                   alt={image.alt}
+                  width={image.width}
+                  height={image.height}
                   className="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 flex items-end bg-gradient-to-t from-navy-dark/80 to-transparent p-6 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
@@ -113,9 +133,13 @@ const LookInsideSection = () => {
           </VisuallyHidden>
           {selectedImage && (
             <div className="relative">
-              <img
+              <ResponsiveImage
                 src={selectedImage.src}
+                webpSrcSet={selectedImage.webpSrcSet}
+                sizes="100vw"
                 alt={selectedImage.alt}
+                width={selectedImage.width}
+                height={selectedImage.height}
                 className="w-full rounded-xl"
               />
               <div className="absolute bottom-0 left-0 right-0 rounded-b-xl bg-gradient-to-t from-navy-dark to-transparent p-6">

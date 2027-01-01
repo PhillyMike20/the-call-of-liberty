@@ -1,4 +1,6 @@
+import { ResponsiveImage } from "@/components/landing/ResponsiveImage";
 import authorPhoto from "@/assets/author.jpg";
+import author256 from "@/assets/optimized/author-256.webp";
 
 const AuthorTeaserSection = () => {
   return (
@@ -6,9 +8,13 @@ const AuthorTeaserSection = () => {
       <div className="container px-4">
         <div className="mx-auto flex max-w-4xl flex-col items-center gap-8 rounded-2xl bg-card p-8 shadow-xl md:flex-row md:p-12">
           <div className="h-32 w-32 overflow-hidden rounded-full shadow-lg ring-4 ring-secondary/30">
-            <img
+            <ResponsiveImage
               src={authorPhoto}
+              webpSrcSet={`${author256} 256w`}
+              sizes="8rem"
               alt="Michael Stirm II"
+              width={800}
+              height={800}
               className="h-full w-full object-cover"
             />
           </div>

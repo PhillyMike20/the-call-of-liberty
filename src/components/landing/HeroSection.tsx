@@ -6,7 +6,10 @@ import {
   SAMPLE_PDF_URL,
   SHORT_DESCRIPTION,
 } from "@/lib/site";
+import { ResponsiveImage } from "@/components/landing/ResponsiveImage";
 import bookCover from "@/assets/book-cover-new.jpeg";
+import cover480 from "@/assets/optimized/cover-480.webp";
+import cover800 from "@/assets/optimized/cover-800.webp";
 
 const HeroSection = () => {
   return (
@@ -20,9 +23,14 @@ const HeroSection = () => {
         <div className="animate-float">
           <div className="relative">
             <div className="absolute -inset-4 bg-gold/20 blur-2xl rounded-lg" />
-            <img
+            <ResponsiveImage
               src={bookCover}
+              webpSrcSet={`${cover480} 480w, ${cover800} 800w`}
+              sizes="(max-width: 768px) 18rem, 24rem"
               alt="The Call of Liberty: George Washington's Epic Journey - Book Cover"
+              width={1199}
+              height={1920}
+              loading="eager"
               className="relative w-72 rounded-md border-[3px] border-gold shadow-2xl md:w-80 lg:w-96"
             />
           </div>
@@ -94,7 +102,7 @@ const HeroSection = () => {
         </div>
       </div>
 
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <div className="absolute bottom-8 left-1/2 hidden -translate-x-1/2 animate-bounce md:block">
         <div className="w-6 h-10 border-2 border-cream/50 rounded-full flex justify-center pt-2">
           <div className="w-1.5 h-3 bg-cream/50 rounded-full" />
         </div>
