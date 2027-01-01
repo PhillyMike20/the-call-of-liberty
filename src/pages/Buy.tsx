@@ -8,6 +8,7 @@ import {
   BOOK_PRICE_USD,
   KINDLE_ISBN,
   KINDLE_OFFER_NOTE,
+  PAGE_PATHS,
   SAMPLE_PDF_URL,
 } from "@/lib/site";
 import { ResponsiveImage } from "@/components/landing/ResponsiveImage";
@@ -20,7 +21,7 @@ const Buy = () => {
     title: "Buy The Call of Liberty | Paperback and Kindle",
     description:
       "Buy The Call of Liberty: George Washington's Epic Journey as a paperback or Kindle edition on Amazon.",
-    path: "/buy",
+    path: PAGE_PATHS.buy,
   });
 
   return (

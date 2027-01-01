@@ -1,4 +1,5 @@
 import { ResponsiveImage } from "@/components/landing/ResponsiveImage";
+import { PAGE_PATHS } from "@/lib/site";
 import authorPhoto from "@/assets/author.jpg";
 import author256 from "@/assets/optimized/author-256.webp";
 
@@ -32,7 +33,7 @@ const AuthorTeaserSection = () => {
               of their own.
             </p>
             <a
-              href="/author"
+              href={PAGE_PATHS.author}
               className="font-semibold text-primary underline-offset-4 hover:underline"
             >
               Read the full author story

@@ -3,11 +3,12 @@ import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { AmazonBuyLink } from "@/components/landing/AmazonBuyLink";
+import { PAGE_PATHS } from "@/lib/site";
 
 const navLinks = [
-  { href: "/book", label: "The Book" },
-  { href: "/educators", label: "Educators" },
-  { href: "/author", label: "Author" },
+  { href: PAGE_PATHS.book, label: "The Book" },
+  { href: PAGE_PATHS.educators, label: "Educators" },
+  { href: PAGE_PATHS.author, label: "Author" },
 ];
 
 const SiteHeader = () => {

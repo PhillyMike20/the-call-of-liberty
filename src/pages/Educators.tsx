@@ -4,13 +4,14 @@ import EducatorGuideSection from "@/components/landing/EducatorGuideSection";
 import { AmazonBuyLink } from "@/components/landing/AmazonBuyLink";
 import { Button } from "@/components/ui/button";
 import { usePageMeta } from "@/hooks/use-page-meta";
+import { PAGE_PATHS } from "@/lib/site";
 
 const Educators = () => {
   usePageMeta({
     title: "For Educators & Homeschoolers | The Call of Liberty",
     description:
       "Resources for families, librarians, teachers, and homeschoolers reading The Call of Liberty with children ages 7–12.",
-    path: "/educators",
+    path: PAGE_PATHS.educators,
   });
 
   return (

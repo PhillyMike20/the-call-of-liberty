@@ -1,5 +1,26 @@
 export const SITE_URL = "https://thecallofliberty.com";
 
+/** Cloudflare Pages serves directory indexes at trailing-slash URLs. */
+export const PAGE_PATHS = {
+  home: "/",
+  book: "/book/",
+  educators: "/educators/",
+  author: "/author/",
+  buy: "/buy/",
+} as const;
+
+export function canonicalUrl(path: string): string {
+  if (!path || path === "/") {
+    return `${SITE_URL}/`;
+  }
+
+  const withLeadingSlash = path.startsWith("/") ? path : `/${path}`;
+  const withTrailingSlash = withLeadingSlash.endsWith("/")
+    ? withLeadingSlash
+    : `${withLeadingSlash}/`;
+  return `${SITE_URL}${withTrailingSlash}`;
+}
+
 export const BOOK_TITLE = "The Call of Liberty: George Washington's Epic Journey";
 
 export const BOOK_AUTHOR = "Michael Stirm II";
