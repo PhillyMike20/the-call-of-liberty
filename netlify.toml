@@ -1,0 +1,20 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Send www to the apex domain. DNS is managed separately.
+[[redirects]]
+  from = "https://www.thecallofliberty.com/*"
+  to = "https://thecallofliberty.com/:splat"
+  status = 301
+  force = true
+
+# Existing files and Pretty URLs serve prerendered routes first:
+# / -> index.html, /book -> book/index.html, and likewise for
+# /educators, /author, and /buy. Unknown paths get the prerendered 404.
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
