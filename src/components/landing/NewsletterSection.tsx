@@ -52,11 +52,11 @@ const NewsletterSection = () => {
           
           {/* Header */}
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary-foreground mb-4">
-            Stay Updated
+            For Parents and Educators
           </h2>
           <p className="text-lg text-primary-foreground/80 font-body mb-8 leading-relaxed">
-            Join our newsletter for news about upcoming books, educational resources, 
-            and exclusive content for parents and educators.
+            Join the list for news about The Call of Liberty and future resources
+            for families, homeschoolers, librarians, and teachers. This signup is for adults.
           </p>
           
           {/* Form */}

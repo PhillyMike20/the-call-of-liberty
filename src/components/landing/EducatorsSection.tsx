@@ -27,7 +27,7 @@ const benefits = [
 
 const EducatorsSection = () => {
   return (
-    <section className="py-24 bg-gradient-warm">
+    <section id="educators" className="scroll-mt-24 bg-gradient-warm py-24">
       <div className="container px-4">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">

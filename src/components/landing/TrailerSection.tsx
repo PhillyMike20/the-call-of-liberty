@@ -2,13 +2,13 @@ import { AspectRatio } from "@/components/ui/aspect-ratio";
 
 const TrailerSection = () => {
   return (
-    <section className="py-20 bg-gradient-to-b from-background to-secondary/10">
+    <section id="trailer" className="scroll-mt-24">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl text-foreground mb-4">
+        <div className="mb-8 text-center">
+          <h3 className="mb-3 font-serif text-2xl text-primary-foreground md:text-3xl">
             Watch the Book Trailer
-          </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          </h3>
+          <p className="mx-auto max-w-2xl text-lg text-primary-foreground/80">
             Experience a glimpse of George Washington's epic journey
           </p>
         </div>

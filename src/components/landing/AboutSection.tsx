@@ -4,69 +4,63 @@ const features = [
   {
     icon: BookOpen,
     title: "Epic Poem Style",
-    description: "Written in lyrical verse that makes history unforgettable and a joy to read aloud.",
+    description: "Written in lyrical verse that makes history memorable and a joy to read aloud.",
   },
   {
     icon: Sparkles,
     title: "Mythic Adventure",
-    description: "Reimagines America's founding with the wonder and magic of ancient epic tales.",
+    description: "Reimagines America's founding with the wonder of classical epic tales.",
   },
   {
     icon: Users,
-    title: "Perfect for Families",
-    description: "Ideal for read-alouds, classrooms, and homeschool enrichment for ages 7–12.",
+    title: "Made for Sharing",
+    description: "A read-aloud for families, classrooms, and homeschool settings for ages 7–12.",
   },
 ];
 
-const themes = ["Courage", "Perseverance", "Freedom"];
+const themes = ["Courage", "Perseverance", "Freedom", "Sacrifice"];
 
 const AboutSection = () => {
   return (
-    <section className="py-24 bg-gradient-warm">
+    <section id="about" className="bg-gradient-warm py-24">
       <div className="container px-4">
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-6">
-            A Story That Brings History to Life
+        <div className="mx-auto mb-16 max-w-3xl text-center">
+          <h2 className="mb-6 font-serif text-3xl font-bold text-primary md:text-4xl">
+            What Makes It Different
           </h2>
-          <p className="text-lg text-muted-foreground font-body leading-relaxed">
-            The Call of Liberty transforms the story of America's founding into an epic poem 
-            that captures young imaginations. Through lyrical verse and stunning illustrations, 
-            children discover courage, freedom, and the extraordinary journey of George Washington.
+          <p className="font-body text-lg leading-relaxed text-muted-foreground">
+            The Call of Liberty tells America's founding as an illustrated epic poem.
+            Through lyrical verse and cinematic illustrations, young readers meet
+            courage, freedom, and the myth-inspired journey of George Washington.
           </p>
         </div>
-        
-        {/* Features Grid */}
-        <div className="grid md:grid-cols-3 gap-8 mb-16">
-          {features.map((feature, index) => (
+
+        <div className="mb-16 grid gap-8 md:grid-cols-3">
+          {features.map((feature) => (
             <div
               key={feature.title}
-              className="bg-card rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 text-center flex flex-col items-center"
-              style={{ animationDelay: `${index * 0.1}s` }}
+              className="flex flex-col items-center rounded-xl bg-card p-8 text-center shadow-lg"
             >
-              <div className="w-14 h-14 bg-secondary/20 rounded-lg flex items-center justify-center mb-6">
-                <feature.icon className="w-7 h-7 text-secondary" />
+              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-lg bg-secondary/20">
+                <feature.icon className="h-7 w-7 text-secondary" />
               </div>
-              <h3 className="text-xl font-serif font-semibold text-foreground mb-3">
+              <h3 className="mb-3 font-serif text-xl font-semibold text-foreground">
                 {feature.title}
               </h3>
-              <p className="text-muted-foreground font-body">
-                {feature.description}
-              </p>
+              <p className="font-body text-muted-foreground">{feature.description}</p>
             </div>
           ))}
         </div>
-        
-        {/* Core Themes */}
+
         <div className="text-center">
-          <p className="text-sm uppercase tracking-widest text-muted-foreground mb-4">
+          <p className="mb-4 text-sm uppercase tracking-widest text-muted-foreground">
             Core Themes
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             {themes.map((theme) => (
               <span
                 key={theme}
-                className="px-6 py-3 bg-primary text-primary-foreground rounded-full font-serif text-lg"
+                className="rounded-full bg-primary px-6 py-3 font-serif text-lg text-primary-foreground"
               >
                 {theme}
               </span>

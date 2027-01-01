@@ -3,7 +3,7 @@ import authorPhoto from "@/assets/author.jpg";
 
 const AuthorSection = () => {
   return (
-    <section className="py-24 bg-primary">
+    <section id="author-bio" className="scroll-mt-24 bg-primary py-24">
       <div className="container px-4">
         <div className="max-w-4xl mx-auto">
           {/* Section Header */}
