@@ -2,9 +2,9 @@ import { Button } from "@/components/ui/button";
 import { AmazonBuyLink } from "@/components/landing/AmazonBuyLink";
 
 const navLinks = [
-  { href: "/#book", label: "The Book" },
-  { href: "/#educators", label: "Educators" },
-  { href: "/#author", label: "Author" },
+  { href: "/book", label: "The Book" },
+  { href: "/educators", label: "Educators" },
+  { href: "/author", label: "Author" },
 ];
 
 const SiteHeader = () => {

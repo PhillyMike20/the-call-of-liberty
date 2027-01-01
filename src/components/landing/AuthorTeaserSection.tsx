@@ -25,7 +25,7 @@ const AuthorTeaserSection = () => {
               of Liberty so young readers could meet an American epic of their own.
             </p>
             <a
-              href="#author-bio"
+              href="/author"
               className="font-semibold text-primary underline-offset-4 hover:underline"
             >
               Read the full author story

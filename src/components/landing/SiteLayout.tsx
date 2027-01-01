@@ -1,0 +1,13 @@
+import type { ReactNode } from "react";
+import SiteHeader from "@/components/landing/SiteHeader";
+import FooterSection from "@/components/landing/FooterSection";
+
+export function SiteLayout({ children }: { children: ReactNode }) {
+  return (
+    <>
+      <SiteHeader />
+      <main className="overflow-hidden pt-16">{children}</main>
+      <FooterSection />
+    </>
+  );
+}
