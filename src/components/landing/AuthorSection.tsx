@@ -22,7 +22,7 @@ const AuthorSection = () => {
                     src={authorPhoto}
                     webpSrcSet={`${author256} 256w`}
                     sizes="8rem"
-                    alt="Michael Stirm II"
+                    alt="Michael Stirm II, author of The Call of Liberty"
                     width={800}
                     height={800}
                     className="h-full w-full object-cover"
